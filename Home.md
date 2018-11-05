@@ -7,6 +7,7 @@
 * Stock your xp
 * Stock xp orb (radius 2)
 * drink bottle to recover xp
+* One bootle can store 30lvl (0-30)
 
 ## Downloads
 
